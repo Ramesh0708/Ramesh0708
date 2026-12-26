@@ -1,7 +1,7 @@
 # Hi, I'm Ramesh Choudhary 👋
 
 Cloud & Open Source Builder · Senior Associate Technical Support Engineer @ **IDeaS – A SAS Company** · Pune, India
-☁️ AWS & GCP Certified · 🤝 Group Leader @ IBM User Group Pune · AWS User Group Pune & Cloud Native Pune · 🚀 Founder @ **[Arthya](https://arthya.co.in)**
+☁️ AWS & GCP Certified · 🤝 Group Leader @ IBM User Group Pune · AWS User Group Pune & Cloud Native Pune ·  Founder @ **[Arthya](https://arthya.co.in)**
 
 ![Profile views](https://komarev.com/ghpvc/?username=ramesh0708&label=Profile%20views&color=0e75b6&style=flat) [![TrafficBot Pro](https://img.shields.io/badge/TrafficBot%20Pro-GitHub%20Action-red?style=flat&logo=github)](https://github.com/marketplace/actions/trafficbot-pro)
 
